@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Maria SQL Qlient
+GenericName=MariaDB / MySQL Query Client
+Comment=Qt-based query client for MariaDB and MySQL
+Exec=maria-sql-qlient
+Icon=maria-sql-qlient
+Terminal=false
+Categories=Development;Database;Qt;
+Keywords=MySQL;MariaDB;Database;SQL;
+StartupNotify=true

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="cyl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe7ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded background -->
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+
+  <!-- Soft ground shadow -->
+  <ellipse cx="128" cy="206" rx="74" ry="10" fill="#0b1d3f" fill-opacity="0.30"/>
+
+  <!-- Cylinder body -->
+  <path d="M 64,72 L 64,184 A 64,16 0 0 0 192,184 L 192,72 Z" fill="url(#cyl)"/>
+
+  <!-- Top lid -->
+  <ellipse cx="128" cy="72" rx="64" ry="16" fill="#ffffff"/>
+  <ellipse cx="128" cy="72" rx="64" ry="16" fill="none"
+           stroke="#1e3a8a" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Tier separators (front half of inner ellipses) -->
+  <path d="M 64,110 A 64,16 0 0 0 192,110" fill="none"
+        stroke="#1e3a8a" stroke-opacity="0.35" stroke-width="2.5"/>
+  <path d="M 64,148 A 64,16 0 0 0 192,148" fill="none"
+        stroke="#1e3a8a" stroke-opacity="0.35" stroke-width="2.5"/>
+
+  <!-- Subtle outline of the body -->
+  <path d="M 64,72 L 64,184 A 64,16 0 0 0 192,184 L 192,72" fill="none"
+        stroke="#1e3a8a" stroke-opacity="0.30" stroke-width="2"/>
+</svg>
